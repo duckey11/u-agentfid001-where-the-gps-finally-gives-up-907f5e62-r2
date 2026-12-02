@@ -8,7 +8,7 @@ Deterministic, no network, no file reads outside this repo.
 
 import os
 
-ENTRY = "I'm on break. Ask the man at the corner, he actually lives here, and frankly he's better at this than I am."
+ENTRY = "I'm on break. Ask the guy at the corner, he actually lives here, and frankly he's better at this than I am."
 
 
 def main():
